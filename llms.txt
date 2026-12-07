@@ -1,0 +1,9 @@
+# /SHAH'S Medical & Dental Complex/
+
+Canonical Origin: https://haseeb-demo.github.io/shah-s-medical-dental-complex
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/shah-s-medical-dental-complex/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/shah-s-medical-dental-complex/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/shah-s-medical-dental-complex/robots.txt): Crawler rules and permissions.
